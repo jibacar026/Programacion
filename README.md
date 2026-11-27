@@ -40,10 +40,22 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 | [Capicúa](/tema3/capicua.java) | Calcula si un numero es capicúa
 
 
-### Tema 4 - Pendiente
+### Tema 4 - Funciones matemáticas, caracteres y cadenas
 | Ejercicio | Descripción |
 |-----------|-------------|
-| [xxxx](/tema4/xxx.java) | Descripción
+| [cartaAleatoria](/tema4/cartaAleatoria.java) | Muestra una carta aleatoria de la baraja francesa |
+| [quiniela](/tema4/quiniela.java) | Genera un resultado de quiniela aleatorio con probabilidades del 50%, 30% y 20% |
+| [palabraAleatoria](/tema4/palabraAleatoria.java) | Genera una palabra de cinco letras aleatorias en mayúsculas y minúsculas |
+| [lineaAleatoria](/tema4/lineaAleatoria.java) | Dibuja una línea de cinco caracteres aleatorios entre #, $, €, y & |
+| [lineaAleatoria2](/tema4/lineaAleatoria2.java) | Dibuja una línea de cinco caracteres aleatorios entre *, -, =, ., | y @ |
+| [partirNumero](/tema4/partirNumero.java) | Divide un número en dos partes según la posición indicada |
+| [insertarDigito](/tema4/insertarDigito.java) | Inserta un dígito en la posición indicada de un número |
+| [insertarMitad](/tema4/insertarMitad.java) | Inserta los símbolos <> en la mitad de una cadena |
+| [dividirPalabra](/tema4/dividirPalabra.java) | Divide una palabra desde la primera letra A |
+| [notas](/tema4/notas.java) | Lee cinco notas y calcula redondeos, media, máximo y mínimo |
+| [comprobarNumero](/tema4/comprobarNumero.java) | Comprueba que un número tenga entre dos y siete dígitos |
+| [separarNombre](/tema4/separarNombre.java) | Separa el nombre y los dos apellidos en cadenas diferentes |
+
 
 ### Tema 5 - Pendiente
 | Ejercicio | Descripción |
