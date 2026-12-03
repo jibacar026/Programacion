@@ -57,10 +57,28 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 | [separarNombre](/tema4/separarNombre.java) | Separa el nombre y los dos apellidos en cadenas diferentes |
 
 
-### Tema 5 - Pendiente
+### Tema 5 - Bucles
 | Ejercicio | Descripción |
 |-----------|-------------|
-| [xxxx](/tema5/xxx.java) | Descripción
+| [Cohete](/tema5/Cohete.java) | Cuenta desde 5 hasta 0 con un bucle while y muestra el mensaje de despegue |
+| [TablaDelNueve](/tema5/TablaDelNueve.java) | Muestra la tabla de multiplicar del 9 del 1 al 10 utilizando un bucle for |
+| [Calificacion](/tema5/Calificacion.java) | Convierte una nota numérica en una calificación textual utilizando if y else if |
+| [EscaleraNumeros](/tema5/EscaleraNumeros.java) | Dibuja una escalera de números utilizando bucles anidados |
+| [EscaleraInvertida](/tema5/EscaleraInvertida.java) | Dibuja una escalera de números en orden descendente con espacios |
+| [EscaleraSimetrica](/tema5/EscaleraSimetrica.java) | Dibuja una escalera simétrica de números utilizando bucles anidados |
+| [NumerosPrimos](/tema5/NumerosPrimos.java) | Muestra todos los números primos del 1 al 50 |
+| [SumarNumeros](/tema5/SumarNumeros.java) | Suma números enteros introducidos por teclado hasta que se introduce un 0 |
+| [NumerosPares](/tema5/NumerosPares.java) | Muestra todos los números pares comprendidos entre 1 y el número introducido |
+| [ContarCifras](/tema5/ContarCifras.java) | Cuenta las cifras de un número entero positivo sin convertirlo a texto |
+| [RectanguloAsteriscos](/tema5/RectanguloAsteriscos.java) | Dibuja un rectángulo de asteriscos según el número de filas y columnas indicado |
+| [CuadradoNumerico](/tema5/CuadradoNumerico.java) | Dibuja un cuadrado de N filas y N columnas con números del 1 al N |
+| [MatrizNumeros](/tema5/MatrizNumeros.java) | Muestra una matriz cuyos valores son el resultado de multiplicar el número de la fila por el de la columna |
+| [ContarVocales](/tema5/ContarVocales.java) | Cuenta el número de vocales que contiene una cadena de caracteres |
+| [SumaMedia](/tema5/SumaMedia.java) | Lee números reales positivos hasta introducir 0 y calcula su suma y media aritmética |
+| [BuscarNumero](/tema5/BuscarNumero.java) | Lee números hasta introducir 27 y comprueba si se ha introducido el número 14 |
+| [Factorial](/tema5/Factorial.java) | Calcula el factorial de un número entero positivo utilizando un bucle for |
+| [NumerosFactoriales](/tema5/NumerosFactoriales.java) | Muestra los números desde 1 hasta N junto con el factorial de cada uno |
+| [PrimosEntreMN](/tema5/PrimosEntreMN.java) | Calcula y muestra los números primos comprendidos entre dos números introducidos por teclado |
 
 
 ### Tema 6 - Funciones
