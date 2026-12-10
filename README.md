@@ -85,33 +85,7 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 | [Números amigos](/tema6/ej06.java) | Calcula si dos números son amigos |
 | [Fechas válidas](/tema6/ej07.java) | Programa que calcula el día en una fecha concreta |
 
-### Tema 7 - Arrays
-| Ejercicio | Descripción |
-|-----------|-------------|
-| [Ejercicio01](/tema7/ejercicio01.java) | Rellena un array con los 100 primeros números enteros en orden ascendente y los muestra por pantalla |
-| [Ejercicio02](/tema7/ejercicio02.java) | Rellena un array con los 100 primeros números enteros en orden descendente y los muestra por pantalla |
-| [Ejercicio03](/tema7/ejercicio03.java) | Rellena un array con los números pares comprendidos entre 1 y 100 en orden ascendente |
-| [Ejercicio04](/tema7/ejercicio04.java) | Rellena un array con los números impares comprendidos entre 1 y 100 en orden ascendente |
-| [Ejercicio05](/tema7/ejercicio05.java) | Rellena un array con los números primos entre 1 y 100 utilizando un método para comprobar si un número es primo |
-| [Ejercicio06](/tema7/ejercicio06.java) | Lee 10 números, los almacena en un array y los muestra en orden inverso |
-| [Ejercicio07](/tema7/ejercicio07.java) | Lee 10 números y calcula su suma, resta, multiplicación y división |
-| [Ejercicio08](/tema7/ejercicio08.java) | Rellena un array con los 100 primeros números pares y calcula su suma |
-| [Ejercicio09](/tema7/ejercicio09.java) | Lee 10 números, los almacena en un array y calcula su media |
-| [Ejercicio10](/tema7/ejercicio10.java) | Lee 10 números, los almacena en un array y los ordena de forma ascendente |
-| [Ejercicio11](/tema7/ejercicio11.java) | Lee 5 números para cada uno de dos arrays y copia los 10 números en un tercer array |
-| [Ejercicio12](/tema7/ejercicio12.java) | Lee 5 números, los copia a otro array multiplicados por 2 y muestra el segundo array |
-| [Ejercicio13](/tema7/ejercicio13.java) | Lee 5 números, los multiplica por 2, los guarda junto a los originales en un tercer array y los ordena |
-| [Ejercicio14](/tema7/ejercicio14.java) | Almacena números positivos y negativos en un array y los muestra ordenados |
-| [Ejercicio15](/tema7/ejercicio15.java) | Rellena un array con 20 números y busca un número concreto |
-| [Ejercicio16](/tema7/ejercicio16.java) | Lee una cadena de texto y la muestra al revés |
-| [Ejercicio17](/tema7/ejercicio17.java) | Lee una cadena y cuenta cuántas vocales contiene |
-| [Ejercicio18](/tema7/ejercicio18.java) | Lee una cadena y cuenta cuántas letras mayúsculas contiene |
-| [Ejercicio19](/tema7/ejercicio19.java) | Implementa el cifrado César sumando 3 al código ASCII de cada carácter, con métodos para encriptar y desencriptar |
-| [Ejercicio20](/tema7/ejercicio20.java) | Genera 100 vocales aleatorias y cuenta cuántas veces aparece cada vocal mediante un array de frecuencias |
-| [Ejercicio21](/tema7/ejercicio21.java) | Almacena los nombres y las horas trabajadas de 30 empleados y calcula sus sueldos a 20 € por hora |
-| [Ejercicio22](/tema7/ejercicio22.java) | Busca el empleado que más gana y el que menos gana utilizando los arrays de nombres y horas trabajadas |
-| [Ejercicio23](/tema7/ejercicio23.java) | Gestiona el stock de una tienda mediante arrays, permitiendo dar de alta, buscar y modificar productos |
-| [Ejercicio24](/tema7/ejercicio24.java) | Gestiona las notas de 20 alumnos, permitiendo buscar alumnos, modificar notas, calcular medias y encontrar las notas máxima y mínima |
+
 
 
 
