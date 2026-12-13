@@ -2,6 +2,12 @@
 
 Este repositorio incluye actividades llevadas a cabo en el módulo de programacion.
 
+### Proyecto fin de 1º Trimestre
+| Ejercicio | Descripción |
+|-----------|-------------|
+| [EnlaceAVideo](/Proyecto1ºEv/EnlaceAVideo) | Proyecto de conversión de unidades mediante un menú en consola. |
+
+
 ### Tema 1 - Introducción a las computadoras, a los programas y Java
 | Ejercicio | Descripción |
 |-----------|-------------|
@@ -111,5 +117,6 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 | [Ejercicio22](/tema7/ejercicio22.java) | Busca el empleado que más gana y el que menos gana utilizando los arrays de nombres y horas trabajadas |
 | [Ejercicio23](/tema7/ejercicio23.java) | Gestiona el stock de una tienda mediante arrays, permitiendo dar de alta, buscar y modificar productos |
 | [Ejercicio24](/tema7/ejercicio24.java) | Gestiona las notas de 20 alumnos, permitiendo buscar alumnos, modificar notas, calcular medias y encontrar las notas máxima y mínima |
+
 
 
